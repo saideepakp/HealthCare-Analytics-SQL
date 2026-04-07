@@ -75,4 +75,4 @@ A normalized 5-table relational schema was designed from scratch in SQL Server w
 Sai Deepak Poondla
 Data Analyst | SQL | Power BI | Python | Tableau
 
-[Portfolio](https://saideepakp.github.io) | [LinkedIn](https://linkedin.com/in/yourprofile) | [GitHub](https://github.com/saideepakp)
+[Portfolio](https://saideepakp.github.io) | [LinkedIn](https://www.linkedin.com/in/sai-deepak-poondla-7143ba21a) | [GitHub](https://github.com/saideepakp)
